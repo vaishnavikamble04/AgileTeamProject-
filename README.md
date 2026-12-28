@@ -16,4 +16,4 @@ assign to understand team collaboration & version control
 
 ## Branches Strategy
 -  main : Stable code
--  Feature branches : indiviuial code
+-  Feature branches : indivisuial code
